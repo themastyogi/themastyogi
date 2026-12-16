@@ -132,22 +132,39 @@ I enjoy translating complex business requirements into practical technology solu
 - Delivered end-user training and ERP support.
 
 ---
+## 🚀 Featured Projects
 
-## 📌 Featured Projects
+### 🤖 AI & Intelligent Applications
 
-### 🤖 AI & Chatbot Projects
+**1. FICA Compliance Chatbot** | Python  
+A chatbot project focused on FICA compliance-related queries and information.  
+[View Repository →](https://github.com/themastyogi/fica-compliance-mchatbot)
 
-**1. FICA Compliance Chatbot**
+**2. FICA FDA Chatbot** | JavaScript  
+A chatbot project focused on FDA-related information and assistance.  
+[View Repository →](https://github.com/themastyogi/fica-fda-chatbot)
 
-A Python-based compliance chatbot project.
+---
 
-[View Repository](https://github.com/themastyogi/fica-compliance-mchatbot)
+### ⚙️ Business Automation & Reconciliation
 
-**2. FICA FDA Chatbot**
+**3. OpsMeld Recon Engine** | Python  
+A reconciliation engine project focused on business and financial data reconciliation.  
+[View Repository →](https://github.com/themastyogi/opsmeld-recon-engine)
 
-A JavaScript-based chatbot project.
+---
 
-[View Repository](https://github.com/themastyogi/fica-fda-chatbot)
+### 🏢 Enterprise Applications
+
+**4. Vantage ITSM** | TypeScript  
+An IT Service Management application project.  
+[Private Repository – Authorized Access Only](https://github.com/themastyogi/vantage-itsm1)
+
+---
+
+### 💡 Areas of Interest
+
+ERP Solutions | Food & Beverage Technology | Business Central | AI Applications | Business Automation | Product Innovation
 
 ### 🏢 ERP Implementation Projects
 
