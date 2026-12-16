@@ -187,13 +187,21 @@ My current interests include:
 
 I enjoy connecting with professionals working in ERP, Food & Beverage technology, Microsoft Business Central, Artificial Intelligence and Product Management.
 
-- 💼 **LinkedIn:** [Vikas Kumar](https://www.linkedin.com/in/thevikas1585)
-- 🐙 **GitHub:** [@themastyogi](https://github.com/themastyogi)
+<p align="center">
+  <a href="https://www.linkedin.com/in/thevikas1585/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="https://github.com/themastyogi" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
+<p align="center">
+  <i>Always Learning | Always Exploring | Always Improving 🚀</i>
+</p>
 ---
 
 ### 💡 My Philosophy
 
 *"Technology should not just automate business processes; it should make businesses smarter, simpler and more efficient."*
-
-**Always Learning | Always Exploring | Always Improving 🚀**
