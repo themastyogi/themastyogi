@@ -1,68 +1,194 @@
-# Hi, I'm Vikas Kumar 👋
+# 👋 Hi, I'm Vikas Kumar
 
-### ERP Consultant | Business Central | AI & Automation Enthusiast
+### Senior ERP Functional Consultant | Food & Beverage Technology | Microsoft Dynamics 365 Business Central | AI & Automation
 
-I am a technology professional with **14+ years of experience** in ERP consulting, business process transformation, and Microsoft Dynamics NAV / Dynamics 365 Business Central.
+**14+ Years of Experience | ERP Consulting | Product Ownership | Business Process Transformation**
 
-I enjoy connecting business requirements with technology and exploring how Artificial Intelligence, automation, and modern software solutions can solve real-world business challenges.
+I am an ERP professional with over 14 years of experience in Microsoft Dynamics NAV and Dynamics 365 Business Central, specializing in ERP implementations, functional consulting, solution design, and business process optimization.
 
-Currently exploring Python, Generative AI, AI-powered applications, chatbot development, and intelligent business solutions.
+My experience spans multiple industries, with a strong specialization in **Food & Beverage ERP**, along with Manufacturing, Automotive Dealer Management Systems (DMS), FMCG, Retail, and Duty-Free operations.
 
----
-
-### 🚀 What I Do
-
-- 🏢 **ERP Consulting:** Microsoft Dynamics NAV & Business Central
-- 🍃 **Industry Expertise:** Food & Beverage ERP Solutions
-- 🤖 **Artificial Intelligence:** Generative AI, AI Chatbots & AI Integration
-- 🐍 **Programming:** Python, JavaScript (learning and experimenting)
-- 🔄 **Automation:** Business Process Automation & API Integration
-- 📊 **Product Thinking:** Requirements Analysis, Product Management & Solution Design
+I enjoy translating complex business requirements into practical technology solutions. I am also exploring how Artificial Intelligence, Generative AI, and automation can enhance enterprise applications and simplify business processes.
 
 ---
 
-### 🛠️ Technologies & Tools
+## 🚀 Professional Highlights
+
+- 🍃 **Food & Beverage ERP:** Industry-focused ERP consulting and solution design.
+- 🏢 **Microsoft Dynamics:** 14+ years of experience with Dynamics NAV and Business Central.
+- 📊 **Functional Consulting:** Requirement analysis, GAP-FIT, solution design and implementation.
+- 🎯 **Product Ownership:** Product roadmaps, backlog management and functional specifications.
+- 🤝 **ERP Pre-Sales:** Customer discovery, solution demonstrations, RFI/RFP and POCs.
+- 🤖 **AI Enablement:** Exploring Generative AI, Microsoft Copilot and AI-assisted business workflows.
+- 📈 **Project Delivery:** UAT, stakeholder management, go-live coordination and process improvement.
+
+---
+
+## 🛠️ Areas of Expertise
 
 **ERP & Business Applications**
 
-Microsoft Dynamics 365 Business Central | Microsoft Dynamics NAV | Power BI
+- Microsoft Dynamics 365 Business Central
+- Microsoft Dynamics NAV / Navision
+- Power BI
+- PowerApps and Power Automate
 
-**Programming & AI**
+**Industry Expertise**
 
-Python | JavaScript | Generative AI | Streamlit | REST APIs
+- Food & Beverage
+- Manufacturing
+- Automotive Dealer Management Systems
+- FMCG and Retail
+- Duty-Free
 
-**Tools & Platforms**
+**Functional & Business Processes**
 
-Git | GitHub | VS Code | Power Automate
+- Order to Cash (O2C)
+- Procure to Pay (P2P)
+- Inventory and Warehouse Management
+- Manufacturing and Supply Chain
+- Finance and Business Operations
+- Data Migration and System Integration
+
+**Product & Project Management**
+
+- Product Ownership and Roadmaps
+- Agile and Scrum
+- Backlog Management
+- User Stories and Functional Specifications
+- UAT and Go-Live Coordination
+- Stakeholder Management
+- Risk and Dependency Tracking
+
+**AI & Emerging Technologies**
+
+- ChatGPT, Microsoft Copilot and Gemini
+- Generative AI and AI-powered applications
+- AI-assisted RFP analysis
+- AI chatbot experimentation
+- Business Process Automation
+
+**Currently Exploring**
+
+- Python fundamentals
+- AI agents and intelligent assistants
+- Practical AI application development
+- AI integration with enterprise business applications
 
 ---
 
-### 📌 Featured Projects
+## 💼 Professional Experience
 
-| Project | Description |
-|---|---|
-| [FICA Compliance Chatbot](https://github.com/themastyogi/fica-compliance-mchatbot) | AI chatbot project built with Python. |
-| [FICA FDA Chatbot](https://github.com/themastyogi/fica-fda-chatbot) | JavaScript-based chatbot project. |
+### Senior Consultant – Pre-Sales, Solutioning & AI Enablement
+**Inecta Food ERP | October 2022 – Present**
+
+- Lead functional discovery and solution mapping for Business Central-based Food ERP opportunities.
+- Conduct customer requirement workshops and prepare solution narratives.
+- Support RFI/RFP responses, product demonstrations and proof-of-concepts.
+- Showcase Microsoft Copilot capabilities in Business Central.
+- Explore AI-assisted knowledge management and RFP analysis workflows.
+- Collaborate with product, sales and implementation teams to define scalable solutions.
+- Support project coordination, scope definition and delivery alignment.
+
+### Lead Professional Services Consultant
+**Aptean India Pvt. Ltd. | December 2020 – October 2022**
+
+- Delivered functional consulting for global Food & Beverage ERP implementations.
+- Led requirement analysis, solution design, UAT and go-live readiness.
+- Acted as the primary functional liaison between customers and delivery teams.
+- Managed functional backlogs and delivery priorities.
+- Mentored consultants and reviewed functional designs and test scenarios.
+- Supported process improvement and end-user enablement.
+
+### Functional Designer / Product Owner
+**INCADEA India Pvt. Ltd. | March 2016 – November 2020**
+
+- Translated product vision into functional roadmaps and release plans.
+- Owned and prioritized product backlogs.
+- Authored functional specifications and user stories.
+- Coordinated with development, QA and business stakeholders.
+- Supported OEM and automotive dealer implementations.
+
+### Functional Consultant
+**Trident Information System | October 2011 – March 2016**
+
+- Delivered Microsoft Dynamics NAV implementations.
+- Worked across manufacturing and trading business domains.
+- Conducted GAP-FIT analysis and business workshops.
+- Prepared functional documentation and coordinated testing.
+- Supported data migration, user training and post-go-live activities.
+
+### ERP Administrator
+**Mohani Tea Leaves Pvt. Ltd. | August 2010 – September 2011**
+
+- Implemented Microsoft Navision for finance and operational processes.
+- Supported inventory management and reporting.
+- Coordinated RFID and BI reporting integrations.
+- Delivered end-user training and ERP support.
 
 ---
 
-### 🌱 Currently Learning
+## 📌 Featured Projects
 
-- Building practical AI-powered applications.
-- Exploring LLMs, RAG and AI agent architectures.
-- Integrating AI with enterprise business applications.
-- Developing Python-based automation and solutions.
+### 🤖 AI & Chatbot Projects
+
+**1. FICA Compliance Chatbot**
+
+A Python-based compliance chatbot project.
+
+[View Repository](https://github.com/themastyogi/fica-compliance-mchatbot)
+
+**2. FICA FDA Chatbot**
+
+A JavaScript-based chatbot project.
+
+[View Repository](https://github.com/themastyogi/fica-fda-chatbot)
+
+### 🏢 ERP Implementation Projects
+
+Some of the key implementation engagements in my professional journey:
+
+- **Yaskawa India – Robotics Division:** Functional leadership, GAP-FIT, CRP workshops, UAT and go-live.
+- **African Commodities DMCC – UAE:** Feasibility studies and process improvement.
+- **Modi Industries Ltd. – MKM Group:** SCM and Manufacturing ERP implementation.
+- **Cochin International Airport – Duty Free:** ERP implementation and user enablement.
+
+---
+
+## 🎓 Certifications
+
+- Project Management Professional (PMP®) – Project Management Institute
+- Microsoft Certified: Dynamics 365 Business Central Functional Consultant
+- Certified Scrum Product Owner (CSPO)
+- Product Management Certification
+
+---
+
+## 🌱 Continuous Learning
+
+I believe in continuous learning and staying connected with emerging technologies.
+
+My current interests include:
+
+- Generative AI and enterprise applications
+- Microsoft Copilot and Business Central
+- AI agents and intelligent automation
+- Python and practical application development
+- Connecting business processes with emerging technologies
+
+---
+
+## 🤝 Let's Connect
+
+I enjoy connecting with professionals working in ERP, Food & Beverage technology, Microsoft Business Central, Artificial Intelligence and Product Management.
+
+- 💼 **LinkedIn:** [Vikas Kumar](https://www.linkedin.com/in/thevikas1585)
+- 🐙 **GitHub:** [@themastyogi](https://github.com/themastyogi)
 
 ---
 
 ### 💡 My Philosophy
 
-"Technology is most powerful when it simplifies complexity and solves real business problems."
+*"Technology should not just automate business processes; it should make businesses smarter, simpler and more efficient."*
 
----
-
-### 🤝 Let's Connect
-
-I'm always interested in connecting with people working in AI, ERP, automation, enterprise technology, and innovative software solutions.
-
-**Let's learn, build and share!**
+**Always Learning | Always Exploring | Always Improving 🚀**
