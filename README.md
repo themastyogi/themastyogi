@@ -1,12 +1,11 @@
-# 👋 Hi, I'm Vikas Kumar
-
 <p align="center">
   <img src="assets/Vikas%20Kumar%20GitHub%20ERP%20Portfolio.png"
        width="100%"
        alt="Vikas Kumar - ERP and Food & Beverage Technology">
 </p>
 
-### Senior ERP Functional Consultant | Food & Beverage Technology | Microsoft Dynamics 365 Business Central | AI & Automation
+### Senior ERP Functional Consultant
+**Food & Beverage Technology | Microsoft Dynamics 365 Business Central | AI & Automation**
 
 **14+ Years of Experience | ERP Consulting | Product Ownership | Business Process Transformation**
 
